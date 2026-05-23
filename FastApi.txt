@@ -1,0 +1,7 @@
+pip install fastapi
+pip install uvicorn[standard]
+python -m uvicorn main:app --reload
+python -m venv venv
+venv\Scripts\activate
+
+pip install fastapi uvicorn[standard] mediapipe opencv-python scikit-learn joblib numpy
